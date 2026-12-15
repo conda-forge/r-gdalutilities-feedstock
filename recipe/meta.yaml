@@ -3,7 +3,7 @@
 
 package:
   name: r-gdalutilities
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2a72e990080ad626205c78edc6614959b564413b7fc23132008b7259723571a7
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
